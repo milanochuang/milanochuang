@@ -20,15 +20,12 @@ My differentiator is combining **linguistics** with hands-on **Natural Language 
 - 📖 Master's thesis: GPT-4o classification on political discourse (F1: 0.80 → 0.89)
 - 🎤 International conference presenter (TABU DAG held by the University of Groningen, the Netherlands)
 
----
 
 ## Education
 
 - 🎓 **MA in Linguistics** — National Chengchi University (2021–2025)
 - 🌍 **Exchange, Computational Linguistics** — University of Tübingen (2023–2024)
 - 🎓 **BMS in Information Management + BA in Foreign Language** — National Cheng Kung University (2016–2021)
-
----
 
 ## Tech Stack
 
@@ -49,8 +46,6 @@ My differentiator is combining **linguistics** with hands-on **Natural Language 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 
 **Core skills**: LLM Fine-tuning · RAG · LangGraph · LlamaIndex · Prompt Engineering · Seq Labeling · NER
-
----
 
 ## Featured Projects
 
