@@ -12,9 +12,11 @@
 
 ## About Me
 
-I'm an NLP engineer and LLM developer with a graduate background in computational linguistics (NCCU; exchange at University of Tübingen). I work across the full NLP stack — from data pipelines and BERT fine-tuning to RAG systems and AI agent development.
+Applied Scientist & LLM Developer with a linguistics foundation and hands-on experience across the full AI stack — from BERT fine-tuning and sequence labeling to RAG pipelines and agentic AI systems.
 
-My differentiator is combining **linguistics** with hands-on **Natural Language Processing & LLM engineering** — a rare mix that shapes how I design, evaluate, and interpret language models.
+Currently working as an Applied Scientist at TAO Digital Solutions, building AI translation systems and RAG-based pipelines on Databricks for CDK Global. My background spans 3+ years of NLP research (NCCU), an exchange in Computational Linguistics at the University of Tübingen, and a first-place finish at SemEval-2024.
+
+What sets me apart: a linguistics research background combined with production AI/ML experience. The former shapes how I frame language problems with thorough evaluation. The latter is how I ship solutions that hold up in practice.
 
 - 🏆 [SemEval 2024](https://aclanthology.org/2024.semeval-1.236/): **1st in COPY accuracy**, 2nd overall (numeral-aware generation)
 - 📖 Master's thesis: GPT-4o classification on political discourse (F1: 0.80 → 0.89)
